@@ -1,0 +1,22 @@
+export const randomWords = [
+  "apple", "table", "chair", "house", "river", 
+  "bread", "train", "cloud", "mouse", "plant", 
+  "clock", "brush", "shirt", "spoon", "stone", 
+  "tiger", "water", "phone", "grass", "paper",
+  "pencil", "window", "bottle", "forest", "animal", 
+  "garden", "planet", "family", "street", "camera", 
+  "mirror", "ticket", "jacket", "orange", "rocket", 
+  "silver", "yellow", "winter", "summer", "person",
+  "blanket", "journey", "kitchen", "picture", "teacher", 
+  "diamond", "morning", "evening", "weather", "library", 
+  "country", "airport", "history", "village", "pattern", 
+  "surface", "sweater", "bicycle", "concert", "dessert",
+  "mountain", "hospital", "elephant", "backpack", "keyboard", 
+  "calendar", "umbrella", "festival", "sandwich", "building", 
+  "notebook", "sunlight", "airplane", "painting", "universe", 
+  "magazine", "vacation", "passport", "standard", "language",
+  "furniture", "breakfast", "afternoon", "chocolate", "telephone", 
+  "apartment", "butterfly", "telescope", "newspaper", "sunflower", 
+  "landscape", "adventure", "passenger", "signature", "knowledge", 
+  "beautiful", "character", "statement", "challenge", "transport"
+];

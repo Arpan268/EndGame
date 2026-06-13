@@ -1,0 +1,22 @@
+.language-btn {
+    padding: 6px;
+    margin-right: 4px;
+    border-radius: 3px;
+    font-size: 0.9rem;
+    font-weight: 550;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+}
+
+.languages {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.attempts-left {
+    color: #f9f4da;
+}

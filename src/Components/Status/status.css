@@ -1,0 +1,44 @@
+.statusWon {
+    margin: 0 auto;
+    margin-bottom: 35px;
+    background-color: #10a95b;
+    height: fit-content;
+    max-width: 400px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+.statusLost {
+    margin: 0 auto;
+    margin-bottom: 35px;
+    background-color: #ec5d49;
+    height: fit-content;
+    max-width: 400px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+.farewell {
+    margin: 0 auto;
+    margin-bottom: 35px;
+    background-color: #9856e4;
+    height: fit-content;
+    max-width: 400px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.statusWon h3, .statusLost h3 {
+    margin-bottom: 8px;
+}
+
+.status-container {
+    min-height: 70px;
+    margin-bottom: 35px;
+}
